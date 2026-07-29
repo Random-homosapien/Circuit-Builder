@@ -1,0 +1,37 @@
+
+# Build / output files
+out/
+build/
+dist/
+src/out
+target/
+
+# Compiled artifacts
+*.o
+*.out
+*.exe
+*.class
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# Python (if any)
+__pycache__/
+*.pyc
+
+# Node (if any)
+node_modules/

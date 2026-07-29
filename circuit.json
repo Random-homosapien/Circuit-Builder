@@ -1,0 +1,11 @@
+{
+  "components": [
+    {"id":0,"type":"Switch","x":180,"y":299,"state":true},
+    {"id":1,"type":"LED","x":512,"y":260},
+    {"id":4,"type":"LogicGate","x":342,"y":295,"gateType":"NOT","inputCount":1}
+  ],
+  "wires": [
+    {"fromComponentId":0,"fromPin":1,"toComponentId":4,"toPin":1},
+    {"fromComponentId":4,"fromPin":2,"toComponentId":1,"toPin":1}
+  ]
+}
